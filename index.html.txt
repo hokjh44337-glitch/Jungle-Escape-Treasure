@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jungle Escape Run</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="startScreen" class="overlay">
+      <h1>🌿 Jungle Escape Run</h1>
+      <button onclick="startGame()">게임 시작</button>
+    </div>
+
+    <div id="gameOverScreen" class="overlay hidden">
+      <h1>GAME OVER</h1>
+      <p id="finalScore"></p>
+      <button onclick="restartGame()">다시 시작</button>
+    </div>
+
+    <div id="game">
+      <div class="bg layer1"></div>
+      <div class="bg layer2"></div>
+      <div class="bg layer3"></div>
+      <div id="track"></div>
+
+      <div id="ui">
+        <div>Score: <span id="score">0</span></div>
+        <div>Coins: <span id="coins">0</span></div>
+      </div>
+
+      <div id="player"></div>
+      <div id="monster"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
